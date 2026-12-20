@@ -34,14 +34,18 @@ if (splash) {
   } else {
     document.body.classList.add("splash-open");
     const splashVideo = document.querySelector("#orelia-splash-video");
-    splashVideo?.play?.().catch(() => {});
     if (splashVideo) {
       splashVideo.addEventListener("timeupdate", () => {
         if (!splashVideo.duration) return;
         const progress = Math.min(100, (splashVideo.currentTime / splashVideo.duration) * 100);
-        splashProgress.style.width = `${progress}%`;
+        if (splashProgress) splashProgress.style.width = `${progress}%`;
       });
-      splashVideo.addEventListener("ended", dismissSplash);
+      splashVideo.addEventListener("ended", dismissSplash, { once: true });
+      splashVideo.addEventListener("error", dismissSplash, { once: true });
+      const playAttempt = splashVideo.play();
+      if (playAttempt && typeof playAttempt.catch === "function") {
+        playAttempt.catch(dismissSplash);
+      }
     }
   }
   splashEnter?.addEventListener("click", dismissSplash);
