@@ -200,12 +200,6 @@ h1 em, h2 em, blockquote { font-weight: 400; }
 .story blockquote { margin: 0 auto 1.4rem; font: 400 clamp(2.2rem, 4.2vw, 4.25rem)/1.12 var(--display); letter-spacing: -.025em; }
 .signature { margin: 0; color: var(--muted); font: italic 15px var(--display); }
 .story-flower { position: absolute; top: 15%; right: 8%; color: #d6c6aa; font-size: 60px; }
-.journal { padding-top: 115px; padding-bottom: 120px; }
-.journal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.journal-card img { aspect-ratio: 1.35 / 1; object-fit: cover; margin-bottom: 17px; background: var(--paper-deep); }
-.journal-card .eyebrow { margin-bottom: .5rem; font-size: 8px; }
-.journal-card h3 { min-height: 2.2em; margin: 0 0 .6rem; font: 500 28px/1 var(--display); }
-.journal-card .text-link { border: 0; font-size: 8px; }
 .newsletter { padding: 85px 20px 90px; background: var(--paper-deep); text-align: center; }
 .newsletter .eyebrow { margin-bottom: 1rem; }
 .newsletter h2 { font-size: clamp(2.7rem, 4.2vw, 4.1rem); }
@@ -350,10 +344,6 @@ dialog::backdrop { background: rgba(25,23,20,.57); backdrop-filter: blur(2px); }
   .story { min-height: 380px; }
   .story-inner { padding: 70px 25px; }
   .story-flower { top: 8%; right: 5%; font-size: 38px; }
-  .journal { padding-top: 85px; padding-bottom: 85px; }
-  .journal-grid { grid-template-columns: 1fr; gap: 35px; }
-  .journal-card img { aspect-ratio: 1.45 / 1; }
-  .journal-card h3 { min-height: 0; font-size: 30px; }
   .newsletter { padding: 70px 24px; }
   .newsletter h2 { font-size: 3.1rem; }
   .footer-main { grid-template-columns: 1fr 1fr; gap: 35px 20px; }

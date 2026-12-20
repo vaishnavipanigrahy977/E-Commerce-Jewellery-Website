@@ -635,11 +635,6 @@ newsletterForm.addEventListener("submit", (event) => {
   newsletterForm.reset();
 });
 
-document.querySelectorAll(".journal-card").forEach((card) => card.addEventListener("click", (event) => {
-  event.preventDefault();
-  announce("Our journal is coming soon. Sign up for a note when it arrives.");
-}));
-
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && drawer.classList.contains("is-open")) closeDrawer();
 });
