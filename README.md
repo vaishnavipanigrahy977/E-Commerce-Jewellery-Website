@@ -8,7 +8,7 @@ Open `index.html` in a browser, or serve this directory with any static file ser
 
 ## Included experience
 
-- Editorial landing page, collection browsing, product spotlight, Atelier story, and journal
+- Editorial landing page, collection browsing, product spotlight, and Atelier story
 - Interactive ORELIA video splash intro using `assets/orelia-splash.mp4`
 - Responsive navigation, product wishlist and shopping bag
 - Jewellery finder quiz, gift personalization, and moodboard
